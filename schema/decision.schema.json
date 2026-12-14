@@ -1,0 +1,537 @@
+{
+  "type": "object",
+  "required": [
+    "decision",
+    "rationale",
+    "evidence",
+    "community_input",
+    "conditions",
+    "accountable_owner",
+    "target_dates",
+    "reassessment_trigger_or_date"
+  ],
+  "properties": {
+    "decision": {
+      "type": "object",
+      "required": [
+        "value",
+        "provenance"
+      ],
+      "properties": {
+        "value": {
+          "enum": [
+            "approve",
+            "approve with conditions",
+            "reject",
+            "defer"
+          ]
+        },
+        "provenance": {
+          "const": "synthetic-illustrative"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "method": {
+          "type": "string"
+        },
+        "source_label": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "not recorded in source"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "published"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "source",
+              "page"
+            ]
+          }
+        }
+      ]
+    },
+    "rationale": {
+      "type": "object",
+      "required": [
+        "value",
+        "provenance"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provenance": {
+          "const": "synthetic-illustrative"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "method": {
+          "type": "string"
+        },
+        "source_label": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "not recorded in source"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "published"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "source",
+              "page"
+            ]
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "value",
+        "provenance"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provenance": {
+          "const": "synthetic-illustrative"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "method": {
+          "type": "string"
+        },
+        "source_label": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "not recorded in source"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "published"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "source",
+              "page"
+            ]
+          }
+        }
+      ]
+    },
+    "community_input": {
+      "type": "object",
+      "required": [
+        "value",
+        "provenance"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provenance": {
+          "const": "synthetic-illustrative"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "method": {
+          "type": "string"
+        },
+        "source_label": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "not recorded in source"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "published"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "source",
+              "page"
+            ]
+          }
+        }
+      ]
+    },
+    "conditions": {
+      "type": "object",
+      "required": [
+        "value",
+        "provenance"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provenance": {
+          "const": "synthetic-illustrative"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "method": {
+          "type": "string"
+        },
+        "source_label": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "not recorded in source"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "published"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "source",
+              "page"
+            ]
+          }
+        }
+      ]
+    },
+    "accountable_owner": {
+      "type": "object",
+      "required": [
+        "value",
+        "provenance"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provenance": {
+          "const": "synthetic-illustrative"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "method": {
+          "type": "string"
+        },
+        "source_label": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "not recorded in source"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "published"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "source",
+              "page"
+            ]
+          }
+        }
+      ]
+    },
+    "target_dates": {
+      "type": "object",
+      "required": [
+        "value",
+        "provenance"
+      ],
+      "properties": {
+        "value": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "provenance": {
+          "const": "synthetic-illustrative"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "method": {
+          "type": "string"
+        },
+        "source_label": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "not recorded in source"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "published"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "source",
+              "page"
+            ]
+          }
+        }
+      ]
+    },
+    "reassessment_trigger_or_date": {
+      "type": "object",
+      "required": [
+        "value",
+        "provenance"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provenance": {
+          "const": "synthetic-illustrative"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "method": {
+          "type": "string"
+        },
+        "source_label": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "not recorded in source"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "provenance": {
+                "const": "published"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "source",
+              "page"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

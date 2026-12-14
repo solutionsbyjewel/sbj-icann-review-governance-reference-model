@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "value",
+    "provenance"
+  ],
+  "properties": {
+    "value": {},
+    "provenance": {
+      "enum": [
+        "published",
+        "synthetic-illustrative",
+        "not recorded in source",
+        "derived-from-published-source"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "page": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "method": {
+      "type": "string"
+    },
+    "source_label": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "provenance": {
+            "const": "not recorded in source"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "provenance": {
+            "const": "published"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "source",
+          "page"
+        ]
+      }
+    }
+  ]
+}
