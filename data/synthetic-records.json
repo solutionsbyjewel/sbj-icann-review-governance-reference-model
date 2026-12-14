@@ -1,0 +1,338 @@
+{
+  "recommendations": [
+    {
+      "id": {
+        "value": "SYN-1",
+        "provenance": "synthetic-illustrative"
+      },
+      "title": {
+        "value": "Recommendation 1 — Board development evaluation",
+        "provenance": "synthetic-illustrative"
+      },
+      "c2": {
+        "problem_statement_and_finding": {
+          "value": "No longitudinal evidence pack in illustrative starting scenario.",
+          "provenance": "synthetic-illustrative"
+        },
+        "intended_outcome": {
+          "value": "Improve measured Board development outcomes using a consistent rubric.",
+          "provenance": "synthetic-illustrative"
+        },
+        "measure_and_baseline": {
+          "value": "Share of participants meeting rubric proficiency: 60% (12/20) baseline.",
+          "provenance": "synthetic-illustrative"
+        },
+        "accountable_owner": {
+          "value": "Illustrative Board development program owner",
+          "provenance": "synthetic-illustrative"
+        },
+        "cost_and_resources": {
+          "value": "USD 40,000; 0.25 FTE for six months.",
+          "provenance": "synthetic-illustrative"
+        }
+      },
+      "decision": {
+        "decision": {
+          "value": "approve with conditions",
+          "provenance": "synthetic-illustrative"
+        },
+        "rationale": {
+          "value": "Establish evidence and acceptance criteria before measuring outcomes.",
+          "provenance": "synthetic-illustrative"
+        },
+        "evidence": {
+          "value": "Illustrative baseline 12/20; historical context: 2024 report p. 4.",
+          "provenance": "synthetic-illustrative"
+        },
+        "community_input": {
+          "value": "Illustrative consultation summary; request privacy safeguards and aggregate publication.",
+          "provenance": "synthetic-illustrative"
+        },
+        "conditions": {
+          "value": "Pre-register rubric and denominator; publish aggregate results; protect personal information.",
+          "provenance": "synthetic-illustrative"
+        },
+        "accountable_owner": {
+          "value": "Illustrative Board development program owner",
+          "provenance": "synthetic-illustrative"
+        },
+        "target_dates": {
+          "value": [
+            "2027-03-31 acceptance",
+            "2027-09-30 outcome review"
+          ],
+          "provenance": "synthetic-illustrative"
+        },
+        "reassessment_trigger_or_date": {
+          "value": "2027-09-30 or material rubric change",
+          "provenance": "synthetic-illustrative"
+        }
+      },
+      "metrics": {
+        "value": [
+          {
+            "measure": "Rubric proficiency",
+            "baseline": 60,
+            "latest": 70,
+            "target": 80,
+            "unit": "%",
+            "denominator": 20,
+            "observed": "2027-09-30",
+            "corrective_action": "Review training gaps; repeat evaluation with unchanged rubric.",
+            "owner": "Illustrative Board development program owner"
+          }
+        ],
+        "provenance": "synthetic-illustrative"
+      },
+      "acceptance_criteria": {
+        "value": [
+          "Rubric approved and filed",
+          "Baseline and denominator recorded",
+          "Training delivered; evaluation evidence filed",
+          "Delivery evidence independently reviewed and accepted"
+        ],
+        "provenance": "synthetic-illustrative"
+      },
+      "state": {
+        "value": "implemented",
+        "provenance": "synthetic-illustrative"
+      },
+      "delivery_evidence": {
+        "value": "Illustrative signed acceptance record dated 2027-03-31; evidence pack indexed.",
+        "provenance": "synthetic-illustrative"
+      },
+      "outcome_evidence": {
+        "value": "Illustrative published six-month aggregate result 14/20; 80% outcome target not met.",
+        "provenance": "synthetic-illustrative"
+      },
+      "as_of": {
+        "value": "2027-09-30",
+        "provenance": "synthetic-illustrative"
+      },
+      "positive_outcome_branch": {
+        "provenance": "synthetic-illustrative",
+        "value": {
+          "description": "Alternative hypothetical outcome for the same worked example, distinct from the 70% shortfall scenario.",
+          "approval_date": "2027-01-01",
+          "baseline": 60,
+          "target": 80,
+          "latest": 85,
+          "unit": "%",
+          "denominator": 20,
+          "measurement_date": "2027-09-30",
+          "period_end": "2027-09-30",
+          "publication_date": "2027-10-01",
+          "published_result": "Illustrative published aggregate 17/20; target met.",
+          "accepted_delivery": true,
+          "delivery_evidence": "Illustrative signed acceptance record dated 2027-03-31.",
+          "state": "confirmed effective"
+        }
+      }
+    },
+    {
+      "id": {
+        "value": "SYN-PQC",
+        "provenance": "synthetic-illustrative"
+      },
+      "title": {
+        "value": "Post-quantum DNSSEC readiness",
+        "provenance": "synthetic-illustrative"
+      },
+      "c2": {
+        "problem_statement_and_finding": {
+          "value": "Quantum-vulnerable signature dependencies require inventory and migration planning in illustrative scope.",
+          "provenance": "synthetic-illustrative"
+        },
+        "intended_outcome": {
+          "value": "Maintain identifier-system security and continuity during cryptographic transition.",
+          "provenance": "synthetic-illustrative"
+        },
+        "measure_and_baseline": {
+          "value": "Inventory coverage 0/10 illustrative components; validated pilots 0/2.",
+          "provenance": "synthetic-illustrative"
+        },
+        "accountable_owner": {
+          "value": "Illustrative SSR technical program owner",
+          "provenance": "synthetic-illustrative"
+        },
+        "cost_and_resources": {
+          "value": "USD 150,000; 1.0 FTE plus community technical review.",
+          "provenance": "synthetic-illustrative"
+        }
+      },
+      "decision": {
+        "decision": {
+          "value": "defer",
+          "provenance": "synthetic-illustrative"
+        },
+        "rationale": {
+          "value": "Await interoperable pilot and validated dependency inventory.",
+          "provenance": "synthetic-illustrative"
+        },
+        "evidence": {
+          "value": "Illustrative inventory and NIST reference milestones.",
+          "provenance": "synthetic-illustrative"
+        },
+        "community_input": {
+          "value": "Illustrative technical community requests interoperability and rollback tests.",
+          "provenance": "synthetic-illustrative"
+        },
+        "conditions": {
+          "value": "Continue quarterly reporting during deferral; complete inventory and publish scope.",
+          "provenance": "synthetic-illustrative"
+        },
+        "accountable_owner": {
+          "value": "Illustrative SSR technical program owner",
+          "provenance": "synthetic-illustrative"
+        },
+        "target_dates": {
+          "value": [
+            "2027-03-31 inventory",
+            "2027-09-30 pilot review"
+          ],
+          "provenance": "synthetic-illustrative"
+        },
+        "reassessment_trigger_or_date": {
+          "value": "2027-09-30 or published algorithm deprecation date triggers assessment for On-Demand review",
+          "provenance": "synthetic-illustrative"
+        }
+      },
+      "metrics": {
+        "value": [
+          {
+            "measure": "Inventory coverage",
+            "baseline": 0,
+            "latest": 40,
+            "target": 100,
+            "unit": "%",
+            "denominator": 10,
+            "observed": "2027-06-30",
+            "corrective_action": "Resolve six remaining dependencies.",
+            "owner": "Illustrative SSR technical program owner"
+          },
+          {
+            "measure": "Validated pilots",
+            "baseline": 0,
+            "latest": 0,
+            "target": 2,
+            "unit": "pilots",
+            "denominator": 2,
+            "observed": "2027-06-30",
+            "corrective_action": "Schedule interoperability and rollback evaluation.",
+            "owner": "Illustrative SSR technical program owner"
+          }
+        ],
+        "provenance": "synthetic-illustrative"
+      },
+      "acceptance_criteria": {
+        "value": [
+          "Document algorithm inventory",
+          "Validate interoperability, operational impact and rollback",
+          "Publish transition plan and residual risks",
+          "Review migration milestones in SSR standing scope"
+        ],
+        "provenance": "synthetic-illustrative"
+      },
+      "state": {
+        "value": "in progress",
+        "provenance": "synthetic-illustrative"
+      },
+      "as_of": {
+        "value": "2027-06-30",
+        "provenance": "synthetic-illustrative"
+      },
+      "standing_scope": {
+        "value": "SSR topic slate; identifier systems including DNSSEC.",
+        "provenance": "synthetic-illustrative"
+      },
+      "trigger": {
+        "value": "Publication of an applicable algorithm deprecation date may trigger On-Demand review; accountable authority determines applicability.",
+        "provenance": "synthetic-illustrative"
+      },
+      "nist_reference": {
+        "value": {
+          "deprecation": "after 2030",
+          "disallowance": "after 2035",
+          "scope": "NIST standards and guidelines; external reference milestones, not ICANN requirements"
+        },
+        "provenance": "published",
+        "source": "https://doi.org/10.6028/NIST.IR.8547",
+        "page": 13
+      }
+    }
+  ],
+  "independent_expert": {
+    "expert": {
+      "value": "Illustrative independent reviewer A",
+      "provenance": "synthetic-illustrative"
+    },
+    "statement_of_interest": {
+      "value": "No financial interests or recent engagements declared in the illustrative subject area.",
+      "provenance": "synthetic-illustrative"
+    },
+    "conflict_review": {
+      "value": "Illustrative appointing authority records clearance and requires updates.",
+      "provenance": "synthetic-illustrative"
+    },
+    "terms_of_engagement": {
+      "value": "Evaluate evidence quality; disclose conflicts; publish methodology and findings; no decision authority.",
+      "provenance": "synthetic-illustrative"
+    },
+    "publication_date": {
+      "value": "2027-01-15",
+      "provenance": "synthetic-illustrative"
+    },
+    "recusal": {
+      "value": "Recuse on newly identified conflicts; notify appointing authority.",
+      "provenance": "synthetic-illustrative"
+    }
+  },
+  "pilot_cip": {
+    "baseline_date": {
+      "value": "2027-01-01",
+      "provenance": "synthetic-illustrative"
+    },
+    "review_date": {
+      "value": "2027-12-31",
+      "provenance": "synthetic-illustrative"
+    },
+    "owner": {
+      "value": "Illustrative CIP program owner",
+      "provenance": "synthetic-illustrative"
+    },
+    "criteria": {
+      "value": [
+        {
+          "measure": "Recommendations with complete C2 fields",
+          "baseline": 40,
+          "target": 100,
+          "unit": "%",
+          "denominator": 20
+        },
+        {
+          "measure": "Open records with current measurement",
+          "baseline": 30,
+          "target": 90,
+          "unit": "%",
+          "denominator": 20
+        },
+        {
+          "measure": "Overdue corrective actions",
+          "baseline": 8,
+          "target": 2,
+          "unit": "count",
+          "denominator": 20
+        }
+      ],
+      "provenance": "synthetic-illustrative"
+    },
+    "method": {
+      "value": "Freeze definitions and baseline before pilot review; use same denominators and measurement rules; record exceptions; publish result.",
+      "provenance": "synthetic-illustrative"
+    },
+    "decision_rule": {
+      "value": "All targets must be met and evidence accepted to confirm effectiveness; otherwise retain implementation state and issue corrective actions.",
+      "provenance": "synthetic-illustrative"
+    }
+  }
+}

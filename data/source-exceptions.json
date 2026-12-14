@@ -1,0 +1,101 @@
+[
+  {
+    "id": "SI-01",
+    "record": "4",
+    "description": "No categorical implementation rating; retain null. See pp. 9\u201310.",
+    "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+    "page": 9,
+    "provenance": "derived-from-published-source",
+    "status": "documented; source unchanged"
+  },
+  {
+    "id": "SI-02",
+    "record": "aggregate",
+    "description": "2024 aggregate 25/13/8; transcribed categories 24/13/8 plus one unresolved.",
+    "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+    "page": 4,
+    "provenance": "derived-from-published-source",
+    "status": "documented; source unchanged"
+  },
+  {
+    "id": "SI-03",
+    "record": "aggregate",
+    "description": "2020 p. 57 totals 44; its 11 partial count is paired with 29%. Page 55 reports 13 partial.",
+    "source": "https://gac.icann.org/reports/public/atrt3-report-29may20-en.pdf",
+    "page": 57,
+    "provenance": "derived-from-published-source",
+    "status": "documented; source unchanged"
+  },
+  {
+    "id": "SI-04",
+    "record": "aggregate",
+    "description": "2020 five section subtotals sum to 24/14/7 (45). Section groupings may differ from 2024; no inferred reassignment.",
+    "source": "https://gac.icann.org/reports/public/atrt3-report-29may20-en.pdf",
+    "page": 33,
+    "provenance": "derived-from-published-source",
+    "status": "documented; source unchanged"
+  },
+  {
+    "id": "SI-05",
+    "record": "7.2",
+    "description": "Effectiveness wording appears under implementation label.",
+    "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+    "page": 34,
+    "provenance": "derived-from-published-source",
+    "status": "documented; source unchanged"
+  },
+  {
+    "id": "SI-06",
+    "record": "10.1",
+    "description": "Effectiveness wording appears under implementation label.",
+    "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+    "page": 38,
+    "provenance": "derived-from-published-source",
+    "status": "documented; source unchanged"
+  },
+  {
+    "id": "SI-07",
+    "record": "6.2",
+    "description": "Qualified historical effectiveness retained as effective_qualified; no historical rating confers a prospective lifecycle state.",
+    "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+    "page": 28,
+    "provenance": "derived-from-published-source",
+    "status": "documented; source unchanged"
+  },
+  {
+    "id": "SI-08",
+    "record": "10.2",
+    "description": "Short wording variant normalized to insufficient_information under authorized semantic rule.",
+    "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+    "page": 39,
+    "provenance": "derived-from-published-source",
+    "status": "documented; source unchanged"
+  },
+  {
+    "id": "SI-09",
+    "record": "4",
+    "description": "Original narrative confirms absence of a standalone categorical rating.",
+    "source": "https://gac.icann.org/reports/public/atrt3-report-29may20-en.pdf",
+    "page": 111,
+    "provenance": "derived-from-published-source",
+    "status": "documented; source unchanged"
+  },
+  {
+    "id": "SI-10",
+    "record": "2",
+    "description": "Overall implementation rating takes precedence over component ratings.",
+    "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+    "page": 6,
+    "provenance": "derived-from-published-source",
+    "status": "documented; source unchanged"
+  },
+  {
+    "id": "SI-11",
+    "record": "6.6",
+    "description": "Overall assessment labels used.",
+    "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+    "page": 30,
+    "provenance": "derived-from-published-source",
+    "status": "documented; source unchanged"
+  }
+]

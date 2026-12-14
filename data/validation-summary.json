@@ -1,0 +1,24 @@
+{
+  "historical_total": 46,
+  "applicable_effectiveness_denominator": 43,
+  "layer2": {
+    "insufficient_information": 12,
+    "effective": 12,
+    "effective_qualified": 1,
+    "partially_effective": 11,
+    "not_effective": 7,
+    "not_applicable": 3
+  },
+  "layer3": {
+    "not met": 46
+  },
+  "confirmed_effective": 0,
+  "implementation_reconciliation": {
+    "partially implemented": 13,
+    "unresolved": 1,
+    "not implemented": 8,
+    "implemented": 24
+  },
+  "record_assignment_mismatches": 0,
+  "provenance": "derived-from-published-source"
+}

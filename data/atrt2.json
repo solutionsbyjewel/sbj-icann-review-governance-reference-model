@@ -1,0 +1,4012 @@
+[
+  {
+    "id": {
+      "value": "1",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 4
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 4
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 4
+      },
+      "effectiveness": {
+        "value": "Insufficient information to assess.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 4
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "insufficient_information",
+        "effectiveness_applicable": true,
+        "unassessable": true
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "anchor_rationale": {
+      "value": "no detailed data is available to support this as required in the recommendation.",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": {
+      "value": "2",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 6
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 6
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 6
+      },
+      "effectiveness": {
+        "value": "Insufficient information to assess.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 6
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "insufficient_information",
+        "effectiveness_applicable": true,
+        "unassessable": true
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": "Overall implementation assessment used; component ratings excluded from totals.",
+      "provenance": "derived-from-published-source"
+    }
+  },
+  {
+    "id": {
+      "value": "3",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 8
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 8
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 8
+      },
+      "effectiveness": {
+        "value": "Insufficient information to assess.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 8
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "insufficient_information",
+        "effectiveness_applicable": true,
+        "unassessable": true
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "4",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 9
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 9
+    },
+    "layer1": {
+      "implementation": {
+        "value": null,
+        "provenance": "not recorded in source",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 9
+      },
+      "effectiveness": {
+        "value": "Insufficient information to assess.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 10
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "insufficient_information",
+        "effectiveness_applicable": true,
+        "unassessable": true
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": "No categorical implementation rating; narrative pp. 9–10 and original report p. 111. Historical implementation rating remains null.",
+      "provenance": "derived-from-published-source"
+    }
+  },
+  {
+    "id": {
+      "value": "5",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 12
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 12
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Not Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 12
+      },
+      "effectiveness": {
+        "value": "Not Applicable.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 12
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "not_applicable",
+        "effectiveness_applicable": false,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "9.1",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 13
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 13
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Not Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 13
+      },
+      "effectiveness": {
+        "value": "Not applicable.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 13
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "not_applicable",
+        "effectiveness_applicable": false,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "9.2",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 14
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 14
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 14
+      },
+      "effectiveness": {
+        "value": "Insufficient information to assess.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 14
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "insufficient_information",
+        "effectiveness_applicable": true,
+        "unassessable": true
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "9.3",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 15
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 15
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 15
+      },
+      "effectiveness": {
+        "value": "Insufficient information to assess.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 15
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "insufficient_information",
+        "effectiveness_applicable": true,
+        "unassessable": true
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "9.5",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 16
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 16
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 16
+      },
+      "effectiveness": {
+        "value": "Insufficient information to assess.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 16
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "insufficient_information",
+        "effectiveness_applicable": true,
+        "unassessable": true
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "10.5",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 17
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 17
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 17
+      },
+      "effectiveness": {
+        "value": "Partially effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 17
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "partially_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "12.1",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 18
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 18
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 18
+      },
+      "effectiveness": {
+        "value": "Partially Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 18
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "partially_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "12.2",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 18
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 18
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 18
+      },
+      "effectiveness": {
+        "value": "Effective",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 18
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "12.3",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 19
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 19
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Not Implemented",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 19
+      },
+      "effectiveness": {
+        "value": "Insufficient information to assess.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 19
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "insufficient_information",
+        "effectiveness_applicable": true,
+        "unassessable": true
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "12.4",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 20
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 20
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 20
+      },
+      "effectiveness": {
+        "value": "Partially Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 20
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "partially_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "12.5",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 21
+    },
+    "group": {
+      "value": "Board",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 21
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 21
+      },
+      "effectiveness": {
+        "value": "Partially Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 21
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "partially_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.1a",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 22
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 22
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 22
+      },
+      "effectiveness": {
+        "value": "Not effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 22
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "not_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.1b",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 23
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 23
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 23
+      },
+      "effectiveness": {
+        "value": "Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 24
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.1c",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 24
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 24
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 24
+      },
+      "effectiveness": {
+        "value": "effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 24
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.1d",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 24
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 24
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 24
+      },
+      "effectiveness": {
+        "value": "Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 24
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.1e",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 26
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 26
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 26
+      },
+      "effectiveness": {
+        "value": "Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 26
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.1f",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 26
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 26
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 26
+      },
+      "effectiveness": {
+        "value": "Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 26
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.1g",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 26
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 26
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 26
+      },
+      "effectiveness": {
+        "value": "Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 27
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.1h",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 27
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 27
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially Implemented",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 27
+      },
+      "effectiveness": {
+        "value": "Partially effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 27
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "partially_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": "Effectiveness rating occurs at end of effectiveness narrative.",
+      "provenance": "derived-from-published-source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.2",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 28
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 28
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 28
+      },
+      "effectiveness": {
+        "value": "Effective (as much as possible).",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 28
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective_qualified",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": "Qualified historical effectiveness remains a distinct normalized category.",
+      "provenance": "derived-from-published-source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.3",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 28
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 28
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 28
+      },
+      "effectiveness": {
+        "value": "Effective",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 28
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.4",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 29
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 29
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 29
+      },
+      "effectiveness": {
+        "value": "Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 29
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.5",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 29
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 29
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 29
+      },
+      "effectiveness": {
+        "value": "Insufficient information to assess.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 30
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "insufficient_information",
+        "effectiveness_applicable": true,
+        "unassessable": true
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.6",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 30
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 30
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially implemented",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 30
+      },
+      "effectiveness": {
+        "value": "Partially effective",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 31
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "partially_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": "Overall assessments used for both fields.",
+      "provenance": "derived-from-published-source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.7",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 32
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 32
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 32
+      },
+      "effectiveness": {
+        "value": "Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 32
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.8",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 32
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 32
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 32
+      },
+      "effectiveness": {
+        "value": "Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 33
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "6.9",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 33
+    },
+    "group": {
+      "value": "GAC",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 33
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 33
+      },
+      "effectiveness": {
+        "value": "effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 33
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "7.1",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 34
+    },
+    "group": {
+      "value": "Public Input",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 34
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 34
+      },
+      "effectiveness": {
+        "value": "Partially effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 34
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "partially_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "7.2",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 34
+    },
+    "group": {
+      "value": "Public Input",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 34
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 34
+      },
+      "effectiveness": {
+        "value": "Not Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 34,
+        "source_label": "Implementation assessment"
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "not_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": "Effectiveness rating printed under an implementation-assessment label; retained verbatim in effectiveness field using surrounding context.",
+      "provenance": "derived-from-published-source"
+    }
+  },
+  {
+    "id": {
+      "value": "8",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 35
+    },
+    "group": {
+      "value": "Public Input",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 35
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 35
+      },
+      "effectiveness": {
+        "value": "Insufficient information to assess.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 35
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "insufficient_information",
+        "effectiveness_applicable": true,
+        "unassessable": true
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "9.4",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 36
+    },
+    "group": {
+      "value": "Public Input",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 36
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 36
+      },
+      "effectiveness": {
+        "value": "Insufficient information to assess.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 36
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "insufficient_information",
+        "effectiveness_applicable": true,
+        "unassessable": true
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "10.1",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 37
+    },
+    "group": {
+      "value": "PDP",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 37
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 37
+      },
+      "effectiveness": {
+        "value": "Partially Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 38,
+        "source_label": "Implementation Assessment"
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "partially_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": "Effectiveness rating printed under an implementation-assessment label; retained verbatim in effectiveness field using surrounding context.",
+      "provenance": "derived-from-published-source"
+    }
+  },
+  {
+    "id": {
+      "value": "10.2",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 39
+    },
+    "group": {
+      "value": "PDP",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 39
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 39
+      },
+      "effectiveness": {
+        "value": "Insufficient Information.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 39
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "insufficient_information",
+        "effectiveness_applicable": true,
+        "unassessable": true
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": "Shorter insufficient-information wording; normalized to insufficient_information under authorized rule.",
+      "provenance": "derived-from-published-source"
+    }
+  },
+  {
+    "id": {
+      "value": "10.3",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 40
+    },
+    "group": {
+      "value": "PDP",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 40
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 40
+      },
+      "effectiveness": {
+        "value": "Partially Effective",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 40
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "partially_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "10.4",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 41
+    },
+    "group": {
+      "value": "PDP",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 41
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Not implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 41
+      },
+      "effectiveness": {
+        "value": "Not Applicable.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 41
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "not_applicable",
+        "effectiveness_applicable": false,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "11.1",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 42
+    },
+    "group": {
+      "value": "Reviews",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 42
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Not Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 42
+      },
+      "effectiveness": {
+        "value": "Not effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 42
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "not_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "11.2",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 43
+    },
+    "group": {
+      "value": "Reviews",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 43
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Not implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 43
+      },
+      "effectiveness": {
+        "value": "Not effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 43
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "not_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "11.3",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 44
+    },
+    "group": {
+      "value": "Reviews",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 44
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 44
+      },
+      "effectiveness": {
+        "value": "Partially effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 44
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "partially_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "11.4",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 44
+    },
+    "group": {
+      "value": "Reviews",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 44
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Partially Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 44
+      },
+      "effectiveness": {
+        "value": "Not effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 44
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "not_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "11.5",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 45
+    },
+    "group": {
+      "value": "Reviews",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 45
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 45
+      },
+      "effectiveness": {
+        "value": "Partially Effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 45
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "partially_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "11.6",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 46
+    },
+    "group": {
+      "value": "Reviews",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 46
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Not Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 46
+      },
+      "effectiveness": {
+        "value": "not effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 46
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "not_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  },
+  {
+    "id": {
+      "value": "11.7",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 47
+    },
+    "group": {
+      "value": "Reviews",
+      "provenance": "published",
+      "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+      "page": 47
+    },
+    "layer1": {
+      "implementation": {
+        "value": "Not Implemented.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 47
+      },
+      "effectiveness": {
+        "value": "not effective.",
+        "provenance": "published",
+        "source": "https://www.icann.org/en/system/files/files/atrt3-recommendation-implementation-09feb24-en.pdf",
+        "page": 47
+      }
+    },
+    "layer2": {
+      "value": {
+        "category": "not_effective",
+        "effectiveness_applicable": true,
+        "unassessable": false
+      },
+      "provenance": "derived-from-published-source",
+      "method": "Authorized Layer 2 rules dated 2026-12-13"
+    },
+    "layer3": {
+      "value": {
+        "evidence_standard": "not met",
+        "lifecycle_state": null,
+        "confirmed_effective": false,
+        "missing": [
+          "intended_outcome",
+          "measure_and_baseline",
+          "acceptance_criteria",
+          "published_outcome_result"
+        ],
+        "explanation": "SBJ evidence standard: not met — outcome, measure or baseline not recorded at approval."
+      },
+      "provenance": "derived-from-published-source",
+      "method": "C1/C2 prospective evidence test; no retrospective judgment of ATRT3 ratings"
+    },
+    "c2": {
+      "problem_statement_and_finding": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "intended_outcome": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "measure_and_baseline": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "accountable_owner": {
+        "value": null,
+        "provenance": "not recorded in source"
+      },
+      "cost_and_resources": {
+        "value": null,
+        "provenance": "not recorded in source"
+      }
+    },
+    "acceptance_criteria": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "published_outcome_result": {
+      "value": null,
+      "provenance": "not recorded in source"
+    },
+    "notes": {
+      "value": null,
+      "provenance": "not recorded in source"
+    }
+  }
+]
