@@ -1,0 +1,37 @@
+test_aggregates_disclosure (test_dashboard.DashboardTests.test_aggregates_disclosure) ... ok
+test_brand_tokens (test_dashboard.DashboardTests.test_brand_tokens) ... ok
+test_desktop (test_dashboard.DashboardTests.test_desktop) ... ok
+test_mobile (test_dashboard.DashboardTests.test_mobile) ... ok
+test_section_navigation (test_dashboard.DashboardTests.test_section_navigation) ... ok
+test_adversarial_evidence (test_model.ModelTests.test_adversarial_evidence) ... ok
+test_all_assignments (test_model.ModelTests.test_all_assignments) ... ok
+test_anchor_verbatim (test_model.ModelTests.test_anchor_verbatim) ... ok
+test_cip_expert (test_model.ModelTests.test_cip_expert) ... ok
+test_citations (test_model.ModelTests.test_citations) ... ok
+test_csv_json (test_model.ModelTests.test_csv_json) ... ok
+test_dashboard_payload (test_model.ModelTests.test_dashboard_payload) ... ok
+test_decision_required (test_model.ModelTests.test_decision_required) ... ok
+test_deferral_report (test_model.ModelTests.test_deferral_report) ... ok
+test_denominator (test_model.ModelTests.test_denominator) ... ok
+test_duplicate_stops (test_model.ModelTests.test_duplicate_stops) ... ok
+test_equal_counts_wrong_assignments_stop (test_model.ModelTests.test_equal_counts_wrong_assignments_stop) ... ok
+test_exceptions (test_model.ModelTests.test_exceptions) ... ok
+test_historical_schema (test_model.ModelTests.test_historical_schema) ... ok
+test_impl_reconciliation (test_model.ModelTests.test_impl_reconciliation) ... ok
+test_known_wrong_assignment_stops (test_model.ModelTests.test_known_wrong_assignment_stops) ... ok
+test_no_historical_promotion (test_model.ModelTests.test_no_historical_promotion) ... ok
+test_positive_and_negative_gates (test_model.ModelTests.test_positive_and_negative_gates) ... ok
+test_semantics (test_model.ModelTests.test_semantics) ... ok
+test_synthetic_exclusion (test_model.ModelTests.test_synthetic_exclusion) ... ok
+test_synthetic_schema (test_model.ModelTests.test_synthetic_schema) ... ok
+test_unknown_stops (test_model.ModelTests.test_unknown_stops) ... ok
+test_briefing_counts (test_roadmap.RoadmapTests.test_briefing_counts) ... ok
+test_print_layout (test_roadmap.RoadmapTests.test_print_layout) ... ok
+test_static_content (test_roadmap.RoadmapTests.test_static_content) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 18.965s
+
+OK
+
+Final presentation checks: header and footer official release label verified; Decision Record naming standardized; Google Fonts links and font-family declarations unchanged; 13 data/schema/engine files byte-identical; PDF one page, naming and reference hyperlink verified; rendered PDF visually inspected. Publication authorization and outstanding live/independent assurance remain pending.
